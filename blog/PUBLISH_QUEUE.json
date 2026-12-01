@@ -660,6 +660,16 @@
       "publishedUrl": "https://apolloagent.ai/blog/ai-data-retention-policy-small-business-2026",
       "linkedInPosted": true,
       "category": "business-automation"
+    },
+    {
+      "slug": "aws-quick-ai-native-office-small-business-2026",
+      "title": "AWS Quick Put AI Agents Inside Docs, Sheets, and Slides: What Small Businesses Should Do Next",
+      "status": "published",
+      "publishDate": "2026-12-01",
+      "draftPath": "drafts/aws-quick-ai-native-office-small-business-2026.html",
+      "publishedUrl": "https://apolloagent.ai/blog/aws-quick-ai-native-office-small-business-2026",
+      "linkedInPosted": false,
+      "category": "ai-news"
     }
   ]
 }
