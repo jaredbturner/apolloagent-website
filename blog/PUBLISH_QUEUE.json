@@ -670,6 +670,16 @@
       "publishedUrl": "https://apolloagent.ai/blog/aws-quick-ai-native-office-small-business-2026",
       "linkedInPosted": true,
       "category": "ai-news"
+    },
+    {
+      "slug": "ai-agent-gateway-small-business-2026",
+      "title": "AI Agent Gateways: The Security Layer Small Businesses Need Before Automation Scales",
+      "status": "pending_review",
+      "publishDate": "2026-12-15",
+      "draftPath": "drafts/ai-agent-gateway-small-business-2026.html",
+      "publishedUrl": null,
+      "linkedInPosted": false,
+      "category": "business-automation"
     }
   ]
 }

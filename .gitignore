@@ -8,3 +8,5 @@ styles.css
 __pycache__/
 */__pycache__/
 */*/__pycache__/
+
+blog/.draft-pipeline.lock

@@ -1,0 +1,23 @@
+{
+  "slug": "ai-agent-gateway-small-business-2026",
+  "title": "AI Agent Gateways: The Security Layer Small Businesses Need Before Automation Scales",
+  "publishDate": "2026-12-15",
+  "category": "business-automation",
+  "draftPath": "drafts/ai-agent-gateway-small-business-2026.html",
+  "imagePrompt": "Professional editorial illustration of an AI agent gateway protecting small-business workflows: dark navy and slate background, glowing orange security checkpoint, abstract agent nodes entering, approved email, document, calendar, and cloud tools exiting through shielded policy paths, clean modern SaaS style, no people, no logos, no readable text, 16:9.",
+  "imageAlt": "AI agent requests passing through a secure policy gateway before reaching business applications",
+  "imageCaption": "An agent gateway applies identity, permission, approval, and audit controls before AI can act in business systems.",
+  "factCheckSummary": "Verified Google Agent Gateway, Workspace MCP, Model Armor, AWS AgentCore Gateway, OWASP prompt-injection and excessive-agency guidance, and NIST AI RMF claims against official primary sources on December 12, 2026; no invented statistics, pricing, or case studies.",
+  "topicSelection": "Recovered from the December 7 failed run; timely Google and AWS agent-governance announcements make gateway security a practical next step for small businesses scaling automation.",
+  "runtimeSummary": "Runtime pre-flight: passed; no changes.",
+  "sourceMedia": "/Users/apollo/.openclaw/media/tool-image-generation/ai-agent-gateway-small-business-2026-hero---f1da9cd9-e8b8-4ead-b2ec-06c6418159cc.png",
+  "requestedAt": "2026-12-13T04:50:05+00:00",
+  "status": "pending_review",
+  "stagedAt": "2026-12-13T04:50:05+00:00",
+  "finalizedAt": "2026-12-13T04:50:11+00:00",
+  "heroPath": "images/blog/ai-agent-gateway-small-business-2026-hero.webp",
+  "heroBytes": 86276,
+  "wordCount": 1445,
+  "discordMessageId": "1581533675156283494",
+  "notifiedAt": "2026-12-13T04:50:12+00:00"
+}
