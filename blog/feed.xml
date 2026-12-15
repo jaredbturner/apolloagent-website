@@ -7,8 +7,16 @@
     <language>en-us</language>
     <managingEditor>hello@apolloagent.ai (Apollo Intelligence)</managingEditor>
     <webMaster>hello@apolloagent.ai (Apollo Intelligence)</webMaster>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://apolloagent.ai/blog/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>AI Agent Gateways: The Security Layer Small Businesses Need Before Automation Scales</title>
+      <link>https://apolloagent.ai/blog/ai-agent-gateway-small-business-2026</link>
+      <description>AI agent gateways give small businesses identity, policy, approval, inspection, and audit controls before autonomous workflows scale.</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid>https://apolloagent.ai/blog/ai-agent-gateway-small-business-2026</guid>
+    </item>
 
     <item>
       <title>AWS Quick Put AI Agents Inside Docs, Sheets, and Slides: What Small Businesses Should Do Next</title>

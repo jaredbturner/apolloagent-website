@@ -674,10 +674,10 @@
     {
       "slug": "ai-agent-gateway-small-business-2026",
       "title": "AI Agent Gateways: The Security Layer Small Businesses Need Before Automation Scales",
-      "status": "pending_review",
+      "status": "published",
       "publishDate": "2026-12-15",
       "draftPath": "drafts/ai-agent-gateway-small-business-2026.html",
-      "publishedUrl": null,
+      "publishedUrl": "https://apolloagent.ai/blog/ai-agent-gateway-small-business-2026",
       "linkedInPosted": false,
       "category": "business-automation"
     }
