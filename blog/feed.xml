@@ -7,8 +7,16 @@
     <language>en-us</language>
     <managingEditor>hello@apolloagent.ai (Apollo Intelligence)</managingEditor>
     <webMaster>hello@apolloagent.ai (Apollo Intelligence)</webMaster>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://apolloagent.ai/blog/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First</title>
+      <link>https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026</link>
+      <description>OpenAI’s GPT-Live-1.2 can listen, speak, and see in real time. Here are the small-business workflows worth testing—and the guardrails they need.</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid>https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026</guid>
+    </item>
 
     <item>
       <title>AI Agent Gateways: The Security Layer Small Businesses Need Before Automation Scales</title>

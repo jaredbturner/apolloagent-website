@@ -680,6 +680,16 @@
       "publishedUrl": "https://apolloagent.ai/blog/ai-agent-gateway-small-business-2026",
       "linkedInPosted": true,
       "category": "business-automation"
+    },
+    {
+      "slug": "gpt-live-video-ai-agents-small-business-2026",
+      "title": "GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First",
+      "status": "published",
+      "publishDate": "2026-12-22",
+      "draftPath": "drafts/gpt-live-video-ai-agents-small-business-2026.html",
+      "publishedUrl": "https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026",
+      "linkedInPosted": false,
+      "category": "ai-news"
     }
   ]
 }

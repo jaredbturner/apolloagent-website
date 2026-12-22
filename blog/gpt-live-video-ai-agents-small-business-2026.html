@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="canonical" href="https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026" />
+  <title>GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First — Apollo Intelligence</title>
+  <meta name="description" content="OpenAI’s GPT-Live-1.2 can listen, speak, and see in real time. Here are the small-business workflows worth testing—and the guardrails they need." />
+  <meta property="og:title" content="GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First — Apollo Intelligence" />
+  <meta property="og:description" content="OpenAI’s GPT-Live-1.2 can listen, speak, and see in real time. Here are the small-business workflows worth testing—and the guardrails they need." />
+  <meta property="og:url" content="https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://apolloagent.ai/images/blog/gpt-live-video-ai-agents-small-business-2026-hero.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First",
+    "description": "OpenAI’s GPT-Live-1.2 can listen, speak, and see in real time. Here are the small-business workflows worth testing—and the guardrails they need.",
+    "author": {
+      "@type": "Person",
+      "name": "Jared Turner",
+      "jobTitle": "Founder & CEO",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Apollo Intelligence LLC"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Apollo Intelligence LLC",
+      "url": "https://apolloagent.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://apolloagent.ai/logo.png"
+      }
+    },
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "mainEntityOfPage": "https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026",
+    "image": "https://apolloagent.ai/images/blog/gpt-live-video-ai-agents-small-business-2026-hero.webp"
+  }
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png" />
+  <link rel="preconnect" href="https://www.googletagmanager.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: { DEFAULT: '#4F6EF7', dark: '#3B57E8', light: '#EEF1FE' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #ffffff; color: #0f172a; }
+    .article-body h2 { font-size: 1.5rem; font-weight: 700; color: #0f172a; margin-top: 2.5rem; margin-bottom: 1rem; }
+    .article-body h3 { font-size: 1.25rem; font-weight: 600; color: #0f172a; margin-top: 2rem; margin-bottom: 0.75rem; }
+    .article-body p { color: #475569; line-height: 1.8; margin-bottom: 1.25rem; }
+    .article-body ul, .article-body ol { color: #475569; line-height: 1.8; margin-bottom: 1.25rem; padding-left: 1.5rem; }
+    .article-body ul { list-style-type: disc; }
+    .article-body ol { list-style-type: decimal; }
+    .article-body li { margin-bottom: 0.5rem; }
+    .article-body blockquote { border-left: 4px solid #4F6EF7; padding-left: 1.25rem; margin: 1.5rem 0; color: #334155; font-style: italic; }
+    .article-body strong { color: #0f172a; }
+    .toc-link { transition: color 0.15s; }
+    .toc-link:hover { color: #4F6EF7; }
+    .toc-link.active { color: #4F6EF7; font-weight: 600; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- SKIP TO CONTENT -->
+  <a href="#main-content" class="sr-only focus:not-sr-only" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" onFocus="this.style.cssText='position:static;width:auto;height:auto;overflow:visible;padding:8px 16px;background:#3b52d4;color:#fff;z-index:9999;border-radius:4px;'" onBlur="this.style.cssText='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;'">Skip to main content</a>
+
+  <!-- NAV -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-6 h-14 md:h-20 flex items-center justify-between">
+      <a href="/" class="flex items-center">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="/logo-mobile.webp 656w, /logo-tablet.webp 940w, /logo.webp 1181w"
+            sizes="(max-width: 640px) 328px, 470px" />
+          <img src="/logo.png" alt="Apollo Intelligence" class="h-12 md:h-16 w-auto" width="470" height="160" />
+        </picture>
+      </a>
+      <!-- DESKTOP NAV -->
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="/#services" class="hover:text-slate-900 transition py-2">Services</a>
+        <a href="/#how-it-works" class="hover:text-slate-900 transition py-2">How It Works</a>
+        <a href="/#pricing" class="hover:text-slate-900 transition py-2">Pricing</a>
+        <a href="/blog/" class="text-slate-900 font-semibold transition py-2">Blog</a>
+        <a href="/#faq" class="hover:text-slate-900 transition py-2">FAQ</a>
+      </div>
+      <!-- HAMBURGER MENU BUTTON -->
+      <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 w-10 h-10 items-center justify-center" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span class="w-6 h-0.5 bg-slate-900 transition duration-300" id="menu-line-1"></span>
+        <span class="w-6 h-0.5 bg-slate-900 transition duration-300" id="menu-line-2"></span>
+        <span class="w-6 h-0.5 bg-slate-900 transition duration-300" id="menu-line-3"></span>
+      </button>
+      <a href="https://calendly.com/hello-apolloagent/30min" target="_blank" rel="noopener" class="hidden sm:block bg-brand text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand-dark transition">Book a Call</a>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" style="display:none;position:fixed;inset:0;top:56px;z-index:40;background:#fff;overflow-y:auto;" class="md:hidden">
+    <div class="px-6 py-8 space-y-4">
+      <a href="/#services" class="block text-lg font-medium text-slate-900 hover:text-brand transition py-3 px-2">Services</a>
+      <a href="/#how-it-works" class="block text-lg font-medium text-slate-900 hover:text-brand transition py-3 px-2">How It Works</a>
+      <a href="/#pricing" class="block text-lg font-medium text-slate-900 hover:text-brand transition py-3 px-2">Pricing</a>
+      <a href="/blog/" class="block text-lg font-medium text-slate-900 hover:text-brand transition py-3 px-2">Blog</a>
+      <a href="/#faq" class="block text-lg font-medium text-slate-900 hover:text-brand transition py-3 px-2">FAQ</a>
+      <div class="border-t border-slate-100 pt-4 mt-4">
+        <a href="https://calendly.com/hello-apolloagent/30min" target="_blank" rel="noopener" class="block bg-brand text-white text-center font-semibold py-3 rounded-lg hover:bg-brand-dark transition">Book a Call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 py-24 px-6 relative">
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <span class="text-xs font-bold uppercase tracking-wider text-brand-light bg-brand/20 px-3 py-1 rounded-full">AI News &amp; Analysis</span>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mt-6 mb-6">GPT-Live-1.2 Brings Video to AI Agents: What Small Businesses Should Build First</h1>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-300">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-slate-600 rounded-full flex items-center justify-center text-white font-bold text-xs">JT</div>
+          <span>Jared Turner</span>
+        </div>
+        <span>&middot;</span>
+        <span>December 22, 2026</span>
+        <span>&middot;</span>
+        <span>9 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE CONTENT -->
+  <section class="py-16 px-6" id="main-content">
+    <div class="max-w-6xl mx-auto flex gap-12">
+
+      <!-- TABLE OF CONTENTS -->
+      <aside class="hidden lg:block w-56 shrink-0">
+        <div class="sticky top-28">
+          <p class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-4">Table of Contents</p>
+          <nav class="space-y-3 text-sm">
+            <a href="#what-changed" class="block toc-link text-slate-500">What Changed</a>
+            <a href="#best-workflows" class="block toc-link text-slate-500">Best Workflows</a>
+            <a href="#bad-fits" class="block toc-link text-slate-500">Where It Fails</a>
+            <a href="#guardrails" class="block toc-link text-slate-500">Required Guardrails</a>
+            <a href="#pilot-plan" class="block toc-link text-slate-500">A 30-Day Pilot</a>
+            <a href="#buying-questions" class="block toc-link text-slate-500">Buying Questions</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- MOBILE TOC -->
+      <div class="lg:hidden w-full">
+        <details class="mb-8 bg-slate-50 rounded-xl p-4 border border-slate-100">
+          <summary class="font-semibold text-slate-900 cursor-pointer text-sm">Table of Contents</summary>
+          <nav class="mt-3 space-y-2 text-sm">
+            <a href="#what-changed" class="block text-slate-500 hover:text-brand">What Changed</a>
+            <a href="#best-workflows" class="block text-slate-500 hover:text-brand">Best Workflows</a>
+            <a href="#bad-fits" class="block text-slate-500 hover:text-brand">Where It Fails</a>
+            <a href="#guardrails" class="block text-slate-500 hover:text-brand">Required Guardrails</a>
+            <a href="#pilot-plan" class="block text-slate-500 hover:text-brand">A 30-Day Pilot</a>
+            <a href="#buying-questions" class="block text-slate-500 hover:text-brand">Buying Questions</a>
+          </nav>
+        </details>
+      </div>
+
+      <!-- ARTICLE BODY -->
+      <div class="max-w-[720px] mx-auto w-full">
+
+        <!-- Author + Share Row -->
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-10 pb-8 border-b border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 md:w-12 md:h-12 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold shrink-0">JT</div>
+            <div>
+              <div class="font-semibold text-slate-900 text-sm">Jared Turner</div>
+              <div class="text-xs text-slate-400">Founder &amp; CEO, Apollo Intelligence</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://twitter.com/intent/tweet?text=GPT-Live-1.2+Brings+Video+to+AI+Agents&url=https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026" target="_blank" rel="noopener" class="text-slate-400 hover:text-slate-600 transition" title="Share on Twitter">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://apolloagent.ai/blog/gpt-live-video-ai-agents-small-business-2026" target="_blank" rel="noopener" class="text-slate-400 hover:text-slate-600 transition" title="Share on LinkedIn">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Article Content -->
+        <article class="article-body" data-category="ai-news">
+
+          <p>Video support changes an AI assistant from something that waits for a description into something that can watch a problem unfold. On December 18, OpenAI introduced GPT-Live-1.2, a realtime model that can listen, speak, and process live video simultaneously. It is available in ChatGPT for eligible paid plans and through the OpenAI API, where developers can build agents that respond to a camera or shared phone screen.</p>
+
+          <p>For a small business, the important question is not whether live video looks impressive. It is whether seeing the work removes enough friction to improve service, training, or field operations. The answer is yes in a narrow set of workflows—but only when you design around privacy, mistakes, and human escalation from the beginning.</p>
+
+          <figure class="my-8">
+            <img
+              src="/images/blog/gpt-live-video-ai-agents-small-business-2026-hero.webp"
+              alt="Visual AI support agent using live video to guide a small-business customer through product setup"
+              width="1672"
+              height="941"
+              loading="lazy"
+              decoding="async"
+              class="w-full rounded-xl shadow-lg"
+            />
+            <figcaption class="text-center text-sm text-slate-400 mt-3">Live video gives an AI agent visual context, but reliable workflows still require narrow scope, consent, and human escalation.</figcaption>
+          </figure>
+          <h2 id="what-changed">What GPT-Live-1.2 Actually Changes</h2>
+
+          <p>Earlier voice agents could conduct a natural conversation, but the customer still had to explain what was on a screen, which cable was connected, or which warning light was flashing. According to <a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener" class="text-brand font-semibold hover:underline">OpenAI’s product announcement</a>, GPT-Live-1.2 extends full-duplex audio to video. The model can process speech and video frames while deciding when to answer or hand a harder question to another model.</p>
+
+          <p>OpenAI says the model is the default voice model for ChatGPT Plus, Pro, Business, and Enterprise users, with live video and screen sharing on iOS and Android. Developers can also use video through the API. A new <code>speech_eagerness</code> setting controls how quickly the model responds, which matters when an agent must avoid interrupting a customer who is thinking or working through a physical step.</p>
+
+          <p>The distinction is practical: a customer can show an agent the router ports instead of naming them, or share a phone screen instead of describing a settings menu. That reduces conversational turns and gives the agent more context. It does not make the agent an infallible expert. OpenAI explicitly warns that the model may miss quick movements, misread small text, or say a step was completed when it was skipped.</p>
+
+          <h2 id="best-workflows">The Small-Business Workflows Worth Testing First</h2>
+
+          <h3>1. Guided setup and product onboarding</h3>
+          <p>If your product has a physical setup step, live video can help customers identify parts, follow the right sequence, and confirm visible progress. Think networking equipment, appliances, fitness products, point-of-sale hardware, or equipment rentals. Start with one well-documented procedure whose failure is inconvenient, not dangerous. The agent should guide and verify—not improvise repairs outside the manual.</p>
+
+          <h3>2. Screen-guided software support</h3>
+          <p>Screen sharing is a strong fit when customers get lost in a mobile app or web workflow. An agent can point out the next control, explain a field, and adapt to what is visible. This extends the same service goal described in our <a href="/blog/ai-customer-support-automation-guide" class="text-brand font-semibold hover:underline">guide to automating customer support without losing the human touch</a>: use AI for repeatable navigation and reserve people for judgment, exceptions, and frustrated customers.</p>
+
+          <h3>3. Field-service triage</h3>
+          <p>An HVAC, plumbing, property-management, or maintenance business could use video before dispatch to gather structured observations: equipment label, visible damage, indicator status, and accessibility. The agent should not diagnose hazardous electrical, gas, medical, or structural conditions. It can collect evidence and route the job to the right technician. For teams already evaluating phone automation, our <a href="/blog/ai-voice-agents-small-business" class="text-brand font-semibold hover:underline">small-business AI voice agent guide</a> explains the underlying call-routing and escalation model.</p>
+
+          <h3>4. Employee training with visible checkpoints</h3>
+          <p>A live agent can coach a new employee through a standard operating procedure and ask for confirmation at defined checkpoints. Good candidates include packing an order, staging a room, stocking a display, or configuring a noncritical device. The training source must be an approved SOP, and completion records should identify what the model observed versus what the employee confirmed.</p>
+
+          <h2 id="bad-fits">Where Live Video Agents Are a Bad Fit</h2>
+
+          <p>Do not begin with workflows where a wrong instruction can injure someone, violate a regulation, expose sensitive records, or create an irreversible financial outcome. Medical assessment, electrical repair, safety inspection, identity verification, and final insurance or credit decisions demand controls beyond a general-purpose video model.</p>
+
+          <p>Video is also a poor choice when a photograph or structured form can do the job. Continuous video collects more information, costs more to process, and creates more privacy exposure. Ask for the minimum input necessary. If one image of a serial number plus three questions resolves the issue, do not open a live camera session.</p>
+
+          <p>Finally, avoid treating the model’s confidence as proof. A fluent explanation can still be wrong. Build observable checkpoints: ask the user to confirm the label, scan a code, choose from a known list, or wait while a human reviews the frame. The goal is a faster supported process, not maximum autonomy.</p>
+
+          <h2 id="guardrails">Five Guardrails You Need Before the Camera Turns On</h2>
+
+          <ol>
+            <li><strong>Explicit activation and notice.</strong> The camera should start only after the user chooses it. Explain what the agent can see, why video is useful, and how to stop sharing.</li>
+            <li><strong>Data minimization.</strong> Define whether frames, audio, transcripts, and derived notes are retained. Mask or avoid payment cards, IDs, children, customer records, and bystanders whenever possible.</li>
+            <li><strong>Bounded instructions.</strong> Ground the agent in approved manuals and workflows. Prohibit high-risk advice and tool actions that the use case does not require.</li>
+            <li><strong>Human escalation.</strong> Transfer when the image is unclear, the customer repeats a step, the issue falls outside the procedure, or safety language appears.</li>
+            <li><strong>Audit and shutdown.</strong> Log consent, model version, major instructions, escalation, and outcome. Give an owner the ability to disable the workflow immediately.</li>
+          </ol>
+
+          <p>These controls should sit alongside your existing <a href="/blog/ai-data-retention-policy-small-business-2026" class="text-brand font-semibold hover:underline">AI data-retention policy</a>. A video pilot without a retention decision is not ready for customers, even if the demo works perfectly.</p>
+
+          <h2 id="pilot-plan">A Practical 30-Day Pilot</h2>
+
+          <p><strong>Week one: choose one bounded journey.</strong> Review support tickets and pick a common problem that currently requires several explanatory calls but follows a reliable procedure. Write the success condition, prohibited actions, escalation triggers, and the exact source material the agent may use.</p>
+
+          <p><strong>Week two: build a supervised prototype.</strong> Let employees test the experience with non-sensitive scenes. Include poor lighting, background noise, fast movement, small labels, unexpected screens, and users who skip instructions. Record where the agent guesses, interrupts, or fails to notice a change.</p>
+
+          <p><strong>Week three: run a staff-assisted customer trial.</strong> A human should monitor or be immediately available. Measure completion rate, time to resolution, transfers, repeated instructions, customer opt-out, and factual errors. Do not use “conversation quality” as the only metric; the workflow must reach the correct business outcome.</p>
+
+          <p><strong>Week four: decide whether to expand.</strong> Compare the pilot with the existing support path. Expansion makes sense only if customers finish faster or more successfully without increasing risk, complaints, or rework. If the model helps mainly by collecting better context before a human joins, that is still a valuable design.</p>
+
+          <h2 id="buying-questions">Questions to Ask Before You Build or Buy</h2>
+
+          <p>Confirm the exact platforms and plans that support video, whether API access is generally available, how audio and frames are processed, what data is retained, and whether your business content may be used for training. Ask how the system handles consent, redaction, regional data requirements, accessibility, session limits, latency, and human transfer.</p>
+
+          <p>Then test the uncomfortable cases. What happens when the camera captures a password, another person walks into frame, the user points at the wrong device, or the model claims success too early? Can you retrieve a useful audit trail? Can an administrator stop sessions and revoke connected tools? Product intelligence matters, but operational control matters more.</p>
+
+          <p>GPT-Live-1.2 makes visual, conversational agents available to more businesses. The opportunity is not to place a camera on every process. It is to remove description from one frustrating workflow where seeing the problem genuinely helps. Choose a narrow task, keep the user in control, and prove the outcome under supervision before you scale.</p>
+
+          <p>If you want help selecting a safe first workflow and designing the handoff between AI and your team, <a href="https://calendly.com/hello-apolloagent/30min" class="text-brand font-semibold hover:underline">book a free strategy call with Apollo Intelligence</a>. We will map the customer journey, data boundary, escalation rules, and pilot metrics before you invest in a production build.</p>
+
+        </article>
+
+        <!-- AUTHOR BIO CARD -->
+        <div class="mt-16 pt-8 border-t border-slate-100">
+          <div class="flex items-start gap-5">
+            <div class="w-12 h-12 md:w-16 md:h-16 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold text-lg shrink-0">JT</div>
+            <div>
+              <h4 class="font-bold text-slate-900">Jared Turner</h4>
+              <p class="text-sm text-slate-400 mb-2">Founder &amp; CEO, Apollo Intelligence</p>
+              <p class="text-sm text-slate-500 leading-relaxed">Jared helps small and mid-size businesses implement AI systems that actually work. Before founding Apollo Intelligence, he spent over a decade in operations and technology consulting, with a focus on making complex tools accessible to non-technical teams.</p>
+              <a href="https://www.linkedin.com/in/jaredturner" target="_blank" rel="noopener" class="text-brand text-sm font-semibold hover:underline mt-2 inline-block">Connect on LinkedIn &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED ARTICLES -->
+  <section class="bg-slate-50 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-bold text-slate-900 mb-8">Related Articles</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="group">
+          <a href="/blog/agency-60-percent-admin-reduction-case-study" class="block">
+            <div class="bg-gradient-to-br from-slate-900 to-slate-700 rounded-2xl h-40 flex items-end p-5 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-white bg-white/20 px-3 py-1 rounded-full">Case Study</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 mb-1 group-hover:text-brand transition">How a 12-Person Agency Cut Admin Work by 60% with AI</h3>
+            <div class="text-xs text-slate-400">Apr 14, 2026 &middot; 7 min read</div>
+          </a>
+        </article>
+
+        <article class="group">
+          <a href="/blog/ai-for-legal-teams" class="block">
+            <div class="bg-gradient-to-br from-slate-800 to-blue-900 rounded-2xl h-40 flex items-end p-5 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-white bg-white/20 px-3 py-1 rounded-full">Role Guide (Legal)</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 mb-1 group-hover:text-brand transition">AI for Legal Teams: Contract Review, Intake, and Research Automation</h3>
+            <div class="text-xs text-slate-400">May 10, 2026 &middot; 8 min read</div>
+          </a>
+        </article>
+
+        <article class="group">
+          <a href="/blog/ai-for-operations-managers" class="block">
+            <div class="bg-gradient-to-br from-indigo-900 to-blue-700 rounded-2xl h-40 flex items-end p-5 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-white bg-white/20 px-3 py-1 rounded-full">Role Guide (Ops)</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 mb-1 group-hover:text-brand transition">AI for Operations Managers: Streamlining Workflows Without the Complexity</h3>
+            <div class="text-xs text-slate-400">Apr 28, 2026 &middot; 7 min read</div>
+          </a>
+        </article>
+
+      </div>
+      <div class="text-center mt-10">
+        <a href="/blog/" class="text-brand font-semibold hover:underline">View All Articles &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="bg-brand py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">Ready to test a visual AI agent on a real workflow?</h2>
+      <p class="text-white text-lg mb-10 opacity-90">Book a free strategy call and we’ll map the use case, safety boundary, human handoff, and success metrics.</p>
+      <a href="https://calendly.com/hello-apolloagent/30min" class="bg-white text-brand font-bold px-10 py-4 rounded-xl hover:bg-slate-100 active:bg-slate-200 transition-all duration-150 text-lg inline-block shadow-sm hover:shadow-md">Book Your Free Strategy Call</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-100 py-8 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+      <a href="/"><img src="/logo.png" alt="Apollo Intelligence" class="h-12 w-auto" /></a>
+      <div class="flex gap-6">
+        <a href="/#services" class="text-slate-600 hover:text-slate-900 transition">Services</a>
+        <a href="/#pricing" class="text-slate-600 hover:text-slate-900 transition">Pricing</a>
+        <a href="/blog/" class="text-slate-600 hover:text-slate-900 transition">Blog</a>
+        <a href="mailto:hello@apolloagent.ai" class="text-slate-600 hover:text-slate-900 transition">Contact</a>
+      </div>
+      <div class="text-slate-500">&copy; 2026 Apollo Intelligence LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- TOC highlight script -->
+  <script>
+    (function() {
+      const headings = document.querySelectorAll('.article-body h2[id]');
+      const tocLinks = document.querySelectorAll('.toc-link');
+      if (!headings.length || !tocLinks.length) return;
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            tocLinks.forEach(l => l.classList.remove('active'));
+            document.querySelectorAll('.toc-link[href="#' + entry.target.id + '"]').forEach(a => a.classList.add('active'));
+          }
+        });
+      }, { rootMargin: '-80px 0px -70% 0px' });
+      headings.forEach(h => observer.observe(h));
+    })();
+  </script>
+
+  <script>
+  // ── Mobile menu toggle ──────────────────────────────────────────────────────
+    (function() {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      var l1 = document.getElementById('menu-line-1');
+      var l2 = document.getElementById('menu-line-2');
+      var l3 = document.getElementById('menu-line-3');
+      if (!btn || !menu) return;
+      function openMenu() {
+        menu.style.display = 'block';
+        btn.setAttribute('aria-expanded', 'true');
+        l1.style.transform = 'rotate(45deg) translateY(8px)';
+        l2.style.opacity = '0';
+        l3.style.transform = 'rotate(-45deg) translateY(-8px)';
+        document.body.style.overflow = 'hidden';
+      }
+      function closeMenu() {
+        menu.style.display = 'none';
+        btn.setAttribute('aria-expanded', 'false');
+        l1.style.transform = 'none';
+        l2.style.opacity = '1';
+        l3.style.transform = 'none';
+        document.body.style.overflow = '';
+      }
+      btn.addEventListener('click', function() {
+        menu.style.display === 'block' ? closeMenu() : openMenu();
+      });
+      menu.querySelectorAll('a').forEach(function(a) {
+        a.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+    // ───────────────────────────────────────────────────────────────────────────
+  </script>
+</body>
+</html>
